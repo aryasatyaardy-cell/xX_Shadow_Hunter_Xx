@@ -2,7 +2,7 @@
 A quadrepic data collecting robot designed with adaptive power management as an apporach to natural disaster (mainly earthquake) mitigation trough robotics
 
 ## Overview
-Shadow Hunter is a four-legged data collecting robot made for an IoT competition built around arduino ecosystem, controlled remotely trough a dedicated website
+Shadow Hunter is a four-legged data collecting robot built around arduino ecosystem, controlled remotely trough a dedicated website
 
 This robot is aimed to aid rescue worker passively by providing infield-real-time data in the background, its purpose is not to be seen, but rather to venture to areas that are hard/dangerous to approach
 
