@@ -2,9 +2,9 @@
 Parts:
 * [ESP32-S3](#ESP32S3)
 
-<img width="463" height="355" alt="image" src="https://github.com/user-attachments/assets/8f64e38e-5e6e-4bdd-b6f6-fc041b556391" />
+<a id=ESP32S3></a>  <img width="463" height="355" alt="image" src="https://github.com/user-attachments/assets/8f64e38e-5e6e-4bdd-b6f6-fc041b556391" />
 
-<a id=ESP32S3></a> **ESP32-S3 | 16mb PSRAM**
+**ESP32-S3 | 16mb PSRAM**
 <br>
 This is ESP32 on steroid, I use this to handle 2 servo + walking at the same time and extra GPIO pins, but you can try to use the normal ESP32
 
