@@ -1,5 +1,3 @@
-### Main body (bottom)
-
 <img width="463" height="355" alt="image" src="https://github.com/user-attachments/assets/8f64e38e-5e6e-4bdd-b6f6-fc041b556391" />
 
 **ESP32-S3 | 16mb PSRAM**
@@ -24,7 +22,8 @@ GY-BMI160 6DOF Angular Velocity Gyroscope Sensor
 <br>
 It's a bit overkill to use this as "vibration sensor", but this sensor can output series of data to differentiate between big vibration and small vibration, so you can have an oscillating graph. This module can also be developed into more stuff, like Shadow Hunter understands its orientation, velocity, etc.
 
-### Upper body (top)
+- - - - -
+
 <img width="457" height="453" alt="image" src="https://github.com/user-attachments/assets/50401519-9fb3-4acb-bc44-537025cda610" />
 
 INMP441 (Mic/Sound sensor)
