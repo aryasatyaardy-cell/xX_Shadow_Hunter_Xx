@@ -1,4 +1,4 @@
-<a id=Body></a>
+<a id=BodyTitle></a>
 # Body
 
 Read the [note](#Note) first to understand my terms in this explanations
@@ -35,7 +35,7 @@ The overall design is a sandwhich where the shoulder joints (that hold X and Y s
 
 I'm aware that this isn't the correct term for spider's body part but I will reffer to Shadow's arm part as such
 
-Ok, [go back to the top](#Body)
+Ok, [go back to the top](#BodyTitle)
 
 - - - - -
 
