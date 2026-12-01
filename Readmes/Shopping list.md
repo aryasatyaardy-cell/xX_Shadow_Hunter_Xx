@@ -1,6 +1,8 @@
 # This is all you need to build this project
 Parts:
 * [ESP32-S3](#ESP32S3)
+* [PCA9585](#PCA9685)
+* [GY-BMI160](#GY-BMI160)
 
 <a id=ESP32S3></a>
 
@@ -12,6 +14,8 @@ This is ESP32 on steroid, I use this to handle 2 servo + walking at the same tim
 
 - - - - - 
 
+<a id=PCA9685></a>
+
 <img width="418" height="312" alt="image" src="https://github.com/user-attachments/assets/456dd148-b778-414b-8833-608d84507c7e" />
 
 **PCA9685**
@@ -21,6 +25,8 @@ This is ESP32 on steroid, I use this to handle 2 servo + walking at the same tim
 * 5-7.4v for the servos
 
 - - - - -
+
+<a id=GY-BMI160></a>
 
 <img width="334" height="395" alt="image" src="https://github.com/user-attachments/assets/7f9743e7-0a4a-4a39-b255-f0535a9c0aa0" />
 
