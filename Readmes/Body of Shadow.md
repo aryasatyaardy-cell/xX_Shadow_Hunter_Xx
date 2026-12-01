@@ -6,10 +6,10 @@ Read the [note](#Note) first to understand my terms in this explanations
 The overall design is a sandwhich where the shoulder joints (that hold X and Y servo for the shoulder) is in between the top and bottom body 
 
 ## List of Contents
-* Body
+* [Body](#Body)
 * Upper body
 
-## Body
+<a id=Body></a>## Body
 <img width="1332" height="822" alt="image" src="https://github.com/user-attachments/assets/3bfc41b6-1b12-482b-97bc-60332c22c7e1" />
 
 ### This part will mount:
