@@ -2,7 +2,9 @@
 Parts:
 * [ESP32-S3](#ESP32S3)
 
-<a id=ESP32S3></a>  <img width="463" height="355" alt="image" src="https://github.com/user-attachments/assets/8f64e38e-5e6e-4bdd-b6f6-fc041b556391" />
+<a id=ESP32S3></a>
+
+<img width="463" height="355" alt="image" src="https://github.com/user-attachments/assets/8f64e38e-5e6e-4bdd-b6f6-fc041b556391" />
 
 **ESP32-S3 | 16mb PSRAM**
 <br>
