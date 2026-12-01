@@ -3,9 +3,30 @@
 
 Read the [note](#Note) first to understand my terms in this explanations
 
+The overall design is a sandwhich where the shoulder joints (that hold X and Y servo for the shoulder) is in between the top and bottom body 
+
 ## List of Contents
 * Body
 * Upper body
+
+## Body
+<img width="1332" height="822" alt="image" src="https://github.com/user-attachments/assets/3bfc41b6-1b12-482b-97bc-60332c22c7e1" />
+
+### This part will mount:
+* **Shoulder joints** (the one that hold X and Y dof of the shoulder that connect the thigh to the body)
+<br> Labelled by "A" which exist on every edge of it
+* **ESP32-S3** (the brain)
+<br> Labelled by "D" with measured indentation for the antenna
+* **PCA9685** (shoulder join)
+<br> Labelled by "B" with 4mm diameter holes on each edge with no tolerance, designed pasted from the pca9685 itself, so you can insert a 4mm screw tightly
+* **GY-BMI160** (vibration sensor)
+<br> Labelled by "C" with 3mm diameter holes on 2 side of it with no tolerance, measurements based on the actual BMI160 itself, so you can fit in a 3mm screw (but personally, I just use 4mm screw across all project and drill my way trough)
+* **Side attachement** (to link and hold the top body)
+<br> Labelled by "E" across all 4 sides of the body
+<br> There's a tiny fitted room so the "neck" aka the side attachment can secure itself, you can secure it, with, you guess it, a 4mm screw and nut (it's already a no tolerance hole so you don't really need a nut tho), and also, because there's no tolerance, it's a secure fit without screw tho... but sure, you can use extra security (I don't reccomend it as it's such a hasle to debug your shadow hunter in the future)
+
+<img width="605" height="489" alt="image" src="https://github.com/user-attachments/assets/5c5de653-2e84-4b40-9f9d-343e5aae355b" />
+<img width="605" height="489" alt="image" src="https://github.com/user-attachments/assets/a982cf3c-b22d-4190-b840-593b98dff51b" />
 
 <a id=Note></a>
 ## Note
