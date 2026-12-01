@@ -46,7 +46,8 @@ A digital output omnidirectional microphone, in this project, I only use it to s
 <img width="327" height="267" alt="image" src="https://github.com/user-attachments/assets/d4690fa3-c223-417c-8130-73718341dc60" />
 
 MQ-135 (Air quality sensor)
-
+<br>
+This is a cheap air quality sensor but also limited to detecting an increase in pollutants, and only detect NH3 (ammonia), benzenne, smoke, and carbon dioxide,as a collective
 
 - - - - -
 
@@ -63,6 +64,8 @@ It's cheap and easy (already callibrated to celcius and humidity percentage)
 <img width="437" height="193" alt="image" src="https://github.com/user-attachments/assets/2f175c6c-fcbf-4dd0-848b-0f2631f72b45" />
 
 1S Li-Po Battery | 3.7v output | 1000mah capacity  
+<br>
+This is to power ESP32, INMP441, DHT22, PCA9685's brain part
 
 - - - - -
 
@@ -72,17 +75,23 @@ It's cheap and easy (already callibrated to celcius and humidity percentage)
 <br>
 This battery is not that powerfull, and the legs/servos need more discharge
 
+This is to power the leg servos trough PCA9685
+
 - - - - -
 
 <img width="371" height="315" alt="image" src="https://github.com/user-attachments/assets/283d024a-f0b9-43d7-b688-0d00e65f318d" />
  
 Type-C 1S Li-Po charging module
+<br>
+To charge the 1S Li-Po Battery
 
 - - - - -
 
 <img width="484" height="315" alt="image" src="https://github.com/user-attachments/assets/6abccecc-0554-4098-a08d-7b2324159b65" />
 
 Voltage stepdown from 5v to 3.4v
+<br>
+I connect the 1S Li-Po Battery trough this and then to the ESP32S3, so that it have a healthy voltage input :)
 
 - - - - -
 
