@@ -9,7 +9,8 @@ The overall design is a sandwhich where the shoulder joints (that hold X and Y s
 * [Body](#Body)
 * Upper body
 
-<a id=Body></a>## Body
+<a id=Body></a>
+## Body
 <img width="1332" height="822" alt="image" src="https://github.com/user-attachments/assets/3bfc41b6-1b12-482b-97bc-60332c22c7e1" />
 
 ### This part will mount:
