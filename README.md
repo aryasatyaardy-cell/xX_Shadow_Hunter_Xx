@@ -14,14 +14,9 @@ https://cad.onshape.com/documents/101db17f0d770707a1f008e5/w/02850529fcf0f4326b5
 *  Online web control interface
 
 ## Hyperlinks!
-*  Body design
+*  [Body design](https://github.com/aryasatyaardy-cell/xX_Shadow_Hunter_Xx/blob/main/Readmes/Body%20of%20Shadow.md)
 *  Leg design
 *  Web design
-*  Sensor configuration
-  *  Sound
-  *  Vibration
-  *  Air quality
-  *  Temperature and humidity
 *  Part list
 
 ## Aim
