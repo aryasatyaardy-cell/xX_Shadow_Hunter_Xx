@@ -5,12 +5,8 @@ Read the [note](#Note) first to understand my terms in this explanations
 
 The overall design is a sandwhich where the shoulder joints (that hold X and Y servo for the shoulder) is in between the top and bottom body 
 
-## List of Contents
-* [Body](#Body)
-* Upper body
 
-<a id=Body></a>
-## Body
+## Lower Body
 <img width="1332" height="822" alt="image" src="https://github.com/user-attachments/assets/3bfc41b6-1b12-482b-97bc-60332c22c7e1" />
 
 ### This part will mount:
@@ -29,13 +25,16 @@ The overall design is a sandwhich where the shoulder joints (that hold X and Y s
 <img width="605" height="489" alt="image" src="https://github.com/user-attachments/assets/5c5de653-2e84-4b40-9f9d-343e5aae355b" />
 <img width="605" height="489" alt="image" src="https://github.com/user-attachments/assets/a982cf3c-b22d-4190-b840-593b98dff51b" />
 
+## Upper Body
+
+
 <a id=Note></a>
 ## Note
 <img width="621" height="787" alt="image" src="https://github.com/user-attachments/assets/5e4c8505-de40-4c8f-a982-7f89c7b1fa85" />
 
 I'm aware that this isn't the correct term for spider's body part but I will reffer to Shadow's arm part as such
 
-Ok, [go back to the top](#BodyTitle)
+
 
 - - - - -
 
