@@ -8,7 +8,8 @@ Parts:
 * [DHT22](#DHT22)
 * [LiPo 1S](#LiPo1S)
 * [LiPo 2S](#LiPo2S)
-* [
+* [TP4056](#Type-C)
+* [Volt Step Down](#StepDown)
 
 <a id=ESP32S3></a>
 
