@@ -24,9 +24,10 @@ This is ESP32 on steroid, I use this to handle 2 servo + walking at the same tim
 
 <a id=PCA9685></a>
 
+## PCA9685
+
 <img width="418" height="312" alt="image" src="https://github.com/user-attachments/assets/456dd148-b778-414b-8833-608d84507c7e" />
 
-**PCA9685**
 <br>
 16 channel servo driver, I use this as an expansion board for the ESP32 servo controll, this one only connect 2 pins (SDA and SCL for I2C connection) to your ESP, It's brain have two voltage input
 * 3.7v for the brain
@@ -35,6 +36,8 @@ This is ESP32 on steroid, I use this to handle 2 servo + walking at the same tim
 - - - - -
 
 <a id=GY-BMI160></a>
+
+## GY-BMI160
 
 <img width="334" height="395" alt="image" src="https://github.com/user-attachments/assets/7f9743e7-0a4a-4a39-b255-f0535a9c0aa0" />
 
@@ -46,6 +49,8 @@ It's a bit overkill to use this as "vibration sensor", but this sensor can outpu
 
 <a id=INMP441></a>
 
+## INMP441
+
 <img width="457" height="453" alt="image" src="https://github.com/user-attachments/assets/50401519-9fb3-4acb-bc44-537025cda610" />
 
 INMP441 (Mic/Sound sensor)
@@ -56,6 +61,8 @@ A digital output omnidirectional microphone, in this project, I only use it to s
 
 <a id=MQ135></a>
 
+## MQ135
+
 <img width="327" height="267" alt="image" src="https://github.com/user-attachments/assets/d4690fa3-c223-417c-8130-73718341dc60" />
 
 MQ-135 (Air quality sensor)
@@ -65,6 +72,8 @@ This is a cheap air quality sensor but also limited to detecting an increase in 
 - - - - -
 
 <a id=DHT22></a>
+
+## DHT22
 
 <img width="426" height="374" alt="image" src="https://github.com/user-attachments/assets/11d79b2b-9bb5-4634-8ecb-331fac5a9ede" />
 
@@ -78,6 +87,8 @@ It's cheap and easy (already callibrated to celcius and humidity percentage)
 
 <a id=LiPo1S></a>
 
+## 1S LiPo
+
 <img width="437" height="193" alt="image" src="https://github.com/user-attachments/assets/2f175c6c-fcbf-4dd0-848b-0f2631f72b45" />
 
 1S Li-Po Battery | 3.7v output | 1000mah capacity  
@@ -87,6 +98,8 @@ This is to power ESP32, INMP441, DHT22, PCA9685's brain part
 - - - - -
 
 <a id=LiPo2S></a>
+
+## 2S LiPo
 
 <img width="399" height="215" alt="image" src="https://github.com/user-attachments/assets/47ce06ab-c98a-4743-8c44-603894f230b7" />
 
@@ -100,6 +113,8 @@ This is to power the leg servos trough PCA9685
 
 <a id=Type-C></a>
 
+## TP4056
+
 <img width="371" height="315" alt="image" src="https://github.com/user-attachments/assets/283d024a-f0b9-43d7-b688-0d00e65f318d" />
  
 Type-C 1S Li-Po charging module
@@ -109,6 +124,8 @@ To charge the 1S Li-Po Battery
 - - - - -
 
 <a id=StepDown></a>
+
+## Step Down voltage regulator
 
 <img width="484" height="315" alt="image" src="https://github.com/user-attachments/assets/6abccecc-0554-4098-a08d-7b2324159b65" />
 
