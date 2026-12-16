@@ -12,4 +12,7 @@ All graph except the temp and humidity data is a raw binary data, if it's a big 
 The top right corner shows logged sensor activation that you can download/delete (the delete button delete ALL log data)
 
 ## Downloaded Log
-Downloaded log will show like [this]()
+Downloaded log will show like [this](https://github.com/aryasatyaardy-cell/xX_Shadow_Hunter_Xx/blob/main/Readmes/LogLine%20(5).html)
+
+And if you download it and open it as .txt file, it will open like this
+<img width="521" height="388" alt="image" src="https://github.com/user-attachments/assets/46b291ed-c5a9-4c0a-91d8-273e5154e1d0" />
