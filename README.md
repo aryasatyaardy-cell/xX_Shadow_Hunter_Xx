@@ -17,7 +17,7 @@ https://cad.onshape.com/documents/101db17f0d770707a1f008e5/w/02850529fcf0f4326b5
 *  [Body design](https://github.com/aryasatyaardy-cell/xX_Shadow_Hunter_Xx/blob/main/Readmes/Body%20of%20Shadow.md)
 *  Leg design
 *  [Web design](https://github.com/aryasatyaardy-cell/xX_Shadow_Hunter_Xx/blob/main/Readmes/Web%20Interface.md)
-*  Part list
+*  [Part list](https://github.com/aryasatyaardy-cell/xX_Shadow_Hunter_Xx/blob/main/Readmes/Shopping%20list.md)
 
 ## Aim
 This robot is aimed at assisting disaster mitigation effort by approaching it trough data collecting!
