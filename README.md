@@ -8,6 +8,9 @@ This is a quadrupic robot designed as a baseline for future development, focusin
 I designed this spesifically for Shadow Hunter
 https://cad.onshape.com/documents/101db17f0d770707a1f008e5/w/02850529fcf0f4326b50a129/e/13aa76fb0cc5ad2e015d427e?renderMode=0&uiState=6b2245638f7510ad31d300f6
 
+## Dedicated web for this project
+So I made a web to further explain this project that you can visit [here](https://astanerdy.netlify.app/)
+
 ## Features
 *  Legs, duh
 *  4 Enviromental sensor
