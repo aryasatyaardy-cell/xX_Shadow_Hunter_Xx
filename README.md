@@ -28,7 +28,8 @@ So I made a web to further explain this project that you can visit [here](https:
 *  [Leg design](https://github.com/aryasatyaardy-cell/xX_Shadow_Hunter_Xx/blob/main/Readmes/Leg%20of%20Shadow.md)
 *  [Web design](https://github.com/aryasatyaardy-cell/xX_Shadow_Hunter_Xx/blob/main/Readmes/Web%20Interface.md)
 *  [Part list](https://github.com/aryasatyaardy-cell/xX_Shadow_Hunter_Xx/blob/main/Readmes/Shopping%20list.md)
-*  [BOM file]()
+*  [Printables](https://www.printables.com/model/1988446-xx_shadow_hunter_xx)
+*  [BOM file](https://github.com/aryasatyaardy-cell/xX_Shadow_Hunter_Xx/blob/main/Readmes/BOM.csv)
 *  [Documentation](https://github.com/aryasatyaardy-cell/xX_Shadow_Hunter_Xx/blob/main/Readmes/Development%20.md)
 
 ## Aim
