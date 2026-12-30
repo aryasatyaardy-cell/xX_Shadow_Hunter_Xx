@@ -1,7 +1,7 @@
 # This is all you need to build this project
 Parts:
 * [ESP32-S3](#ESP32S3)
-* [PCA9585](#PCA9685)
+* [PCA9685](#PCA9685)
 * [GY-BMI160](#GY-BMI160)
 * [INMP441](#INMP441)
 * [MQ135](#MQ135)
