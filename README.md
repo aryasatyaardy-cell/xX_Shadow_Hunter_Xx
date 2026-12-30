@@ -2,6 +2,13 @@
 My first robotic project and I take it far!
 <img width="6000" height="4000" alt="DSC08128" src="https://github.com/user-attachments/assets/b64c963a-77cf-445e-a1db-f9ea5c28a4c9" />
 
+## Overview
+
+<img width="5784" height="4560" alt="aryasatyaardy-cell-xX_Shadow_Hunter_Xx-diagram" src="https://github.com/user-attachments/assets/b69b448e-201b-41b6-88b6-a127d344664a" />
+
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/aryasatyaardy-cell/xx_shadow_hunter_xx?utm_source=readme&utm_medium=badge)
+
+
 This is a quadrupic robot designed as a baseline for future development, focusing on natural disaster mitigation trough environment data gathering to aid the decision making of rescue workers.
 
 ## 3D Model
